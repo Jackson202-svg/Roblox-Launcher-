@@ -1,0 +1,1 @@
+fetch('data/games.json').then(res=>res.json()).then(games=>{games.forEach(game=>{let btn=document.createElement('button');btn.textContent='Play '+game.name;btn.onclick=()=>window.location.href='roblox://placeId='+game.placeId;document.body.appendChild(btn);});});
